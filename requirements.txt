@@ -8,3 +8,6 @@ twilio==8.11.0
 httpx==0.24.1
 pydantic==1.10.13
 pydub
+aiohttp>=3.13.3 # not directly required, pinned by Snyk to avoid a vulnerability
+urllib3>=2.6.3 # not directly required, pinned by Snyk to avoid a vulnerability
+werkzeug>=3.1.5 # not directly required, pinned by Snyk to avoid a vulnerability
